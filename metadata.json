@@ -1,0 +1,6 @@
+{
+  "name": "Judge Simulator AI",
+  "description": "Face the Judges Before the Real Judges. Practice your hackathon pitch with AI-powered Technical, Business, and Impact judges.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
